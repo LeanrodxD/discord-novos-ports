@@ -38,6 +38,11 @@ PLATFORMS = {
     "Dreamcast": r"dreamcast",
 }
 
+# Repositórios que não devem ser monitorados
+BLOCKED_REPOS = {
+    "ProjectLeonida/mandy",
+}
+
 QUERIES = [
     "decompilation in:name,description,topics",
     "recompilation in:name,description,topics",
@@ -142,6 +147,11 @@ def discover(state, silent):
 def check_releases(state, silent):
     watch = load_watchlist()
     for repo in sorted(set(watch) | set(state["tracked"])):
+        
+    if repo.lower() in {r.lower() for r in BLOCKED_REPOS}:
+        print(f"[IGNORADO] {repo} está na lista de bloqueio.")
+        continue
+
         rels = gh(f"/repos/{repo}/releases", {"per_page": 1})
         if not rels:
             continue
