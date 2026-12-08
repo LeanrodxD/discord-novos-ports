@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Monitor de ports nativos para PC (decomps/recomps) -> Discord.
-
 1) DESCOBERTA: busca repositórios NOVOS no GitHub (decompilation, recompilation, pc port...).
 2) ATUALIZAÇÕES: avisa novas releases dos projetos em watchlist.json + os descobertos.
 Estado salvo em state.json (commitado pelo workflow). Primeira execução é silenciosa.
@@ -17,7 +16,7 @@ API = "https://api.github.com"
 
 WEBHOOK = os.environ.get("DISCORD_WEBHOOK", "")
 WEBHOOK_UPDATES = os.environ.get("DISCORD_WEBHOOK_UPDATES") or WEBHOOK
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN", "")
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
 MIN_STARS = int(os.environ.get("MIN_STARS", "10"))
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "7"))
@@ -62,7 +61,8 @@ def gh(path, params=None):
         if r.status_code in (403, 429) and r.headers.get("Retry-After"):
             time.sleep(int(r.headers["Retry-After"]) + 1)
             continue
-        if r.status_code == 404:
+        if r.status_code in (404, 451):
+            print(f"[IGNORADO] GitHub retornou HTTP {r.status_code} para {path}")
             return None
         r.raise_for_status()
         return r.json()
@@ -121,6 +121,9 @@ def discover(state, silent):
             "sort": "stars", "order": "desc", "per_page": 30})
         for repo in (data or {}).get("items", []):
             name = repo["full_name"]
+            if name.lower() in {r.lower() for r in BLOCKED_REPOS}:
+                print(f"[IGNORADO] {name} está na lista de bloqueio.")
+                continue
             if name in state["seen"]:
                 continue
             blob = " ".join([repo["name"], repo.get("description") or "", " ".join(repo.get("topics", []))])
@@ -146,21 +149,25 @@ def discover(state, silent):
 
 def check_releases(state, silent):
     watch = load_watchlist()
+    blocked = {r.lower() for r in BLOCKED_REPOS}
+
     for repo in sorted(set(watch) | set(state["tracked"])):
-        
-    if repo.lower() in {r.lower() for r in BLOCKED_REPOS}:
-        print(f"[IGNORADO] {repo} está na lista de bloqueio.")
-        continue
+        if repo.lower() in blocked:
+            print(f"[IGNORADO] {repo} está na lista de bloqueio.")
+            continue
 
         rels = gh(f"/repos/{repo}/releases", {"per_page": 1})
         if not rels:
             continue
+
         rel = rels[0]
         rid = rel["id"]
         old = state["releases"].get(repo)
         state["releases"][repo] = rid
-        if not FORCE and (old is None or old == rid):   # repo novo na lista: só registra, não avisa
+
+        if not FORCE and (old is None or old == rid):
             continue
+
         body = (rel.get("body") or "").strip()
         discord({
             "title": f"🔄 {repo}: {rel.get('name') or rel['tag_name']}",
@@ -168,8 +175,12 @@ def check_releases(state, silent):
             "description": body[:500] + ("…" if len(body) > 500 else ""),
             "color": 0xFEE75C if rel.get("prerelease") else 0x5865F2,
             "fields": [requirements_field(repo, watch.get(repo))],
-            "footer": {"text": "Pré-lançamento" if rel.get("prerelease") else "Nova Versao", "icon_url": "https://img.icons8.com/?size=100&id=5tH5sHqq0t2q&format=png&color=000000"},
+            "footer": {
+                "text": "Pré-lançamento" if rel.get("prerelease") else "Nova Versao",
+                "icon_url": "https://img.icons8.com/?size=100&id=5tH5sHqq0t2q&format=png&color=000000",
+            },
         }, silent, WEBHOOK_UPDATES)
+
 
 
 def main():
