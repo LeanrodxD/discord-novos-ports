@@ -276,7 +276,10 @@
     "GIRITO08/RED-PSP-Port",
     "Lucas-blip-png/smg2-pc-recomp",
     "PepperBelly01/RS3-XBERecomp",
-    "Darmasus/Project-Spira"
+    "Darmasus/Project-Spira",
+    "Nikita56792/switch-wiiu-recomp",
+    "8bitplusUK/outtrigger-recomp",
+    "hankaiyanh-dot/NFSMW2012-Recomp"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -586,7 +589,10 @@
     "GIRITO08/RED-PSP-Port",
     "Lucas-blip-png/smg2-pc-recomp",
     "PepperBelly01/RS3-XBERecomp",
-    "Darmasus/Project-Spira"
+    "Darmasus/Project-Spira",
+    "Nikita56792/switch-wiiu-recomp",
+    "8bitplusUK/outtrigger-recomp",
+    "hankaiyanh-dot/NFSMW2012-Recomp"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -693,7 +699,7 @@
     "bassobr/Far-Cry-Instincts-Recomp": 444587330,
     "NotRexed/Hookshot": 441106443,
     "SeveerJ/Ghoulies_PC_Recomp": 459812860,
-    "cheviman/tmnt-port": 483963695,
+    "cheviman/tmnt-port": 488184986,
     "MattyKen619/Pikmin-PS3-Port": 430991135,
     "Lucas-blip-png/dkb-pc-recomp": 486590239,
     "Goldoire/fefw-recomp": 444749183,
@@ -768,7 +774,7 @@
     "Anthonyp85/TheSuffering-Recomp": 461463767,
     "KijenP/nier-gestalt-port": 467139856,
     "ZigZagBoi1/ScarlettPort": 463801845,
-    "Kendoismebutmaybenot/wondershot": 487739501,
+    "Kendoismebutmaybenot/wondershot": 488056798,
     "ElKiro1311/smrpg-recompiled": 485411692,
     "Elroy1995/starfox-assault-recomp": 486512388,
     "godofknife/TMSRecomp": 479449324,
@@ -834,7 +840,7 @@
     "jeremybris/PathOfNeo-Recomp": 485645066,
     "IlluminaeX/Recompful-Joe-2": 472000475,
     "hcc35980-ai/FASTFusion-Recomp": 483837209,
-    "rsc-pl/UNBURGER-Xenoblade-Recomp-Launcher": 480774105,
+    "rsc-pl/UNBURGER-Xenoblade-Recomp-Launcher": 487938832,
     "BanhMi93P/watchdogs-nx": 483114340,
     "Mcm190/FZFr": 487491561,
     "pixl27/ProjectReCity": 487448206,
@@ -843,6 +849,8 @@
     "GIRITO08/RED-PSP-Port": 485562139,
     "Lucas-blip-png/smg2-pc-recomp": 486819595,
     "starboard-nx/sm3dl-switch": 485078558,
-    "PepperBelly01/RS3-XBERecomp": 486615278
+    "PepperBelly01/RS3-XBERecomp": 486615278,
+    "8bitplusUK/outtrigger-recomp": 483955225,
+    "hankaiyanh-dot/NFSMW2012-Recomp": 486026125
   }
 }
