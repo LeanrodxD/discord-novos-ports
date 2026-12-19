@@ -280,7 +280,9 @@
     "Nikita56792/switch-wiiu-recomp",
     "8bitplusUK/outtrigger-recomp",
     "hankaiyanh-dot/NFSMW2012-Recomp",
-    "saucekid/BR3DS"
+    "saucekid/BR3DS",
+    "meandmydawgcoco-collab/superstar-saga-pc",
+    "TheRealAfsan/Enter-the-Matrix-Remastered"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -594,7 +596,9 @@
     "Nikita56792/switch-wiiu-recomp",
     "8bitplusUK/outtrigger-recomp",
     "hankaiyanh-dot/NFSMW2012-Recomp",
-    "saucekid/BR3DS"
+    "saucekid/BR3DS",
+    "meandmydawgcoco-collab/superstar-saga-pc",
+    "TheRealAfsan/Enter-the-Matrix-Remastered"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -658,7 +662,7 @@
     "danielalves96/gow-pc-port": 443744396,
     "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port": 453262442,
     "hardsilinder/FableDroid": 458550626,
-    "n64hub/mario-party-recomp": 488627722,
+    "n64hub/mario-party-recomp": 488802551,
     "giacomozama/live-and-recompiled": 470504594,
     "ASarafanov/fracturerecomp": 428409247,
     "TekRantGaming/whopping-recompilation-collection": 471277904,
@@ -667,7 +671,7 @@
     "N900x4/HauntingGround-Recomp-Project": 430244582,
     "almost-drowned-rat/THPS2X-Recompiled": 458038118,
     "n64hub/mario-party-2-recomp": 488624288,
-    "n64hub/mario-party-3-recomp": 488607863,
+    "n64hub/mario-party-3-recomp": 488843280,
     "Mabec-games/Conker-Recomped-and-Reloaded": 446815345,
     "TekRantGaming/muppet-racemania-recompiled": 429267956,
     "Adolini1715/Concrete-Jungle-PC": 458581483,
@@ -715,7 +719,7 @@
     "fasipe/Castlevania-COD-QOL": 448135491,
     "adriadam10/mkw-recomp": 483406547,
     "sebaz07/crashwoc-vita": 436404223,
-    "Destinity13/TimeSplitters-2-Native-Linux-Recomp": 487095270,
+    "Destinity13/TimeSplitters-2-Native-Linux-Recomp": 488958059,
     "vfjoo888/SuperWonders": 479827441,
     "LomoXSoft/AfroSamuraiRecomp": 484096945,
     "astromen2009/Syphon-Filter-3-pc-port": 439080094,
@@ -815,8 +819,8 @@
     "azhvibes/reliberty": 470863101,
     "conongnang/totk-sw2-recomp": 477035758,
     "dfdx047/Bonfire": 486996669,
-    "gminustwo/3DNewLand": 485720906,
-    "haaisexyz/dead-aim-pc-port-public": 486569262,
+    "gminustwo/3DNewLand": 488895198,
+    "haaisexyz/dead-aim-pc-port-public": 488961146,
     "jeremybris/I-Ninja-Recompiled": 480872437,
     "majbal87/silent-hill-rust-remaster": 479931676,
     "plv890/dsouls-nx": 472673266,
@@ -854,6 +858,8 @@
     "PepperBelly01/RS3-XBERecomp": 488233802,
     "8bitplusUK/outtrigger-recomp": 483955225,
     "hankaiyanh-dot/NFSMW2012-Recomp": 486026125,
-    "saucekid/BR3DS": 481364189
+    "saucekid/BR3DS": 481364189,
+    "TheRealAfsan/Enter-the-Matrix-Remastered": 488704470,
+    "meandmydawgcoco-collab/superstar-saga-pc": 488784055
   }
 }
