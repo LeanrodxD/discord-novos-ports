@@ -282,7 +282,9 @@
     "hankaiyanh-dot/NFSMW2012-Recomp",
     "saucekid/BR3DS",
     "meandmydawgcoco-collab/superstar-saga-pc",
-    "TheRealAfsan/Enter-the-Matrix-Remastered"
+    "TheRealAfsan/Enter-the-Matrix-Remastered",
+    "ChanseyIsTheBest/pgr4-nx",
+    "meandmydawgcoco-collab/manhunt-pc"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -598,7 +600,9 @@
     "hankaiyanh-dot/NFSMW2012-Recomp",
     "saucekid/BR3DS",
     "meandmydawgcoco-collab/superstar-saga-pc",
-    "TheRealAfsan/Enter-the-Matrix-Remastered"
+    "TheRealAfsan/Enter-the-Matrix-Remastered",
+    "ChanseyIsTheBest/pgr4-nx",
+    "meandmydawgcoco-collab/manhunt-pc"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -662,7 +666,7 @@
     "danielalves96/gow-pc-port": 443744396,
     "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port": 453262442,
     "hardsilinder/FableDroid": 458550626,
-    "n64hub/mario-party-recomp": 488802551,
+    "n64hub/mario-party-recomp": 489108529,
     "giacomozama/live-and-recompiled": 470504594,
     "ASarafanov/fracturerecomp": 428409247,
     "TekRantGaming/whopping-recompilation-collection": 471277904,
@@ -691,7 +695,7 @@
     "minimalice92/bloodwake-recomp": 438180864,
     "AlvaroEPena/bo2-360-nx": 433392192,
     "ChaosTheory1075/mp3-ps5": 430414421,
-    "ClydeyEXE/uc2-recomp": 437211522,
+    "ClydeyEXE/uc2-recomp": 489233583,
     "StevensND/lm-nx": 430716433,
     "TekRantGaming/incredible-hulk-recompiled": 431717185,
     "UwUCammie/Burn3": 432848614,
@@ -709,13 +713,13 @@
     "MattyKen619/Pikmin-PS3-Port": 430991135,
     "Lucas-blip-png/dkb-pc-recomp": 486590239,
     "Goldoire/fefw-recomp": 444749183,
-    "featureJosh/Recompia": 487563392,
+    "featureJosh/Recompia": 489234004,
     "saulob/el-chavo-kart-recompiled": 437274742,
     "kvse/dsr-native": 484195592,
     "kayliox/transformers-armada-recomp": 487603279,
     "LAB0ULANGE/BurnoutLegends-Vita": 472630542,
     "bystritskiy/reUndr2-ps5": 444480391,
-    "Dittobyte/Recompia": 487563392,
+    "Dittobyte/Recompia": 489234004,
     "fasipe/Castlevania-COD-QOL": 448135491,
     "adriadam10/mkw-recomp": 483406547,
     "sebaz07/crashwoc-vita": 436404223,
@@ -744,7 +748,7 @@
     "ZuanCrisp/NX2Navi-Zelda-OOT-Port": 446600421,
     "bassobr/Far-Cry-Instincts-Predator-Recomp": 447381581,
     "Hotwire114/jailbreak-recomp": 473442169,
-    "eliasm4r/WondersBeyondRecomp": 480563099,
+    "eliasm4r/WondersBeyondRecomp": 489212809,
     "scarxity/kirby-forgotten-land-recompiled": 468810433,
     "finalpantasy/new-poke-snap-switch-recomp": 477129755,
     "Lazaer-YZY/ff13-lr-recomp": 457520164,
@@ -808,7 +812,7 @@
     "760hdz-creator/Project-Blacklist-360": 488353752,
     "KushagraSingh78/MotorStormAEPS2Recomp": 468051249,
     "MDashK/SegaRallyChampionshipPC": 469547280,
-    "MorpheusCode117/xc1de-ns2-recomp": 479455307,
+    "MorpheusCode117/xc1de-ns2-recomp": 489038684,
     "MorpheusCode117/xc3-ns2-recomp": 479491782,
     "PepperBelly01/GR2-XBERecomp": 477158101,
     "PotatoRecomp/Fatal-Frame-Collection-Android": 472508848,
@@ -826,7 +830,7 @@
     "plv890/dsouls-nx": 472673266,
     "projectedan/CrisisLauncher": 471237360,
     "reshaped/sonic-adventure": 469563171,
-    "xbenjames/SWBF3-PC": 487020911,
+    "xbenjames/SWBF3-PC": 489045049,
     "yassinsolim/ghosts-recomp": 478327868,
     "vfjoo888/SuperTreasure": 487239182,
     "IlluminaeX/Recompful-Joe": 479820603,
@@ -860,6 +864,8 @@
     "hankaiyanh-dot/NFSMW2012-Recomp": 486026125,
     "saucekid/BR3DS": 481364189,
     "TheRealAfsan/Enter-the-Matrix-Remastered": 488704470,
-    "meandmydawgcoco-collab/superstar-saga-pc": 488784055
+    "meandmydawgcoco-collab/superstar-saga-pc": 488784055,
+    "ChanseyIsTheBest/pgr4-nx": 487634627,
+    "meandmydawgcoco-collab/manhunt-pc": 488806992
   }
 }
