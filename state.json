@@ -284,7 +284,8 @@
     "meandmydawgcoco-collab/superstar-saga-pc",
     "TheRealAfsan/Enter-the-Matrix-Remastered",
     "ChanseyIsTheBest/pgr4-nx",
-    "meandmydawgcoco-collab/manhunt-pc"
+    "meandmydawgcoco-collab/manhunt-pc",
+    "GTA-6-PC-Port-Reverse/.github"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -602,7 +603,8 @@
     "meandmydawgcoco-collab/superstar-saga-pc",
     "TheRealAfsan/Enter-the-Matrix-Remastered",
     "ChanseyIsTheBest/pgr4-nx",
-    "meandmydawgcoco-collab/manhunt-pc"
+    "meandmydawgcoco-collab/manhunt-pc",
+    "GTA-6-PC-Port-Reverse/.github"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -610,7 +612,7 @@
     "ChunchunQ/fifa09-recomp": 421369677,
     "Clergyman0013/arizona-vamp-recomp": 423117616,
     "HarbourMasters/2ship2harkinian": 376134681,
-    "HarbourMasters/Shipwright": 471677212,
+    "HarbourMasters/Shipwright": 489489540,
     "HarbourMasters/SpaghettiKart": 290115373,
     "HarbourMasters/Starship": 220828885,
     "IAndrewJJ/EnchantedArmsRecomp": 487244933,
@@ -675,7 +677,7 @@
     "N900x4/HauntingGround-Recomp-Project": 430244582,
     "almost-drowned-rat/THPS2X-Recompiled": 458038118,
     "n64hub/mario-party-2-recomp": 489323112,
-    "n64hub/mario-party-3-recomp": 488843280,
+    "n64hub/mario-party-3-recomp": 489548809,
     "Mabec-games/Conker-Recomped-and-Reloaded": 446815345,
     "TekRantGaming/muppet-racemania-recompiled": 429267956,
     "Adolini1715/Concrete-Jungle-PC": 458581483,
@@ -775,7 +777,7 @@
     "MTG9T4/strikers-recomp": 485072703,
     "iCosiSenpai/age-of-decomp": 482382347,
     "recomp-nx/fnxf_xiii": 489355658,
-    "recomp-nx/tw2de_nx": 452678981,
+    "recomp-nx/tw2de_nx": 489443816,
     "R0Y00/Xbox2Windows": 453168296,
     "ItsNotRexed/Hookshot": 453855112,
     "VoltTMC/SonicColorsRecomp": 489369455,
@@ -784,10 +786,10 @@
     "Anthonyp85/TheSuffering-Recomp": 461463767,
     "KijenP/nier-gestalt-port": 467139856,
     "ZigZagBoi1/ScarlettPort": 463801845,
-    "Kendoismebutmaybenot/wondershot": 489388591,
+    "Kendoismebutmaybenot/wondershot": 489438939,
     "ElKiro1311/smrpg-recompiled": 488539607,
     "Elroy1995/starfox-assault-recomp": 486512388,
-    "godofknife/TMSRecomp": 479449324,
+    "godofknife/TMSRecomp": 489546212,
     "Simon3Sarkis/fifa-street-3-pc-recomp": 479859993,
     "Anthonyp85/Psi-Ops-The-Mindgate-Conspiracy-ReComp": 463064393,
     "vfjoo888/Super3D": 480854228,
@@ -826,7 +828,7 @@
     "gminustwo/3DNewLand": 488895198,
     "haaisexyz/dead-aim-pc-port-public": 488961146,
     "jeremybris/I-Ninja-Recompiled": 480872437,
-    "majbal87/silent-hill-rust-remaster": 479931676,
+    "majbal87/silent-hill-rust-remaster": 489375544,
     "plv890/dsouls-nx": 472673266,
     "projectedan/CrisisLauncher": 471237360,
     "reshaped/sonic-adventure": 469563171,
@@ -858,7 +860,7 @@
     "ibuhs/Xenith": 486993490,
     "GIRITO08/RED-PSP-Port": 485562139,
     "Lucas-blip-png/smg2-pc-recomp": 486819595,
-    "starboard-nx/sm3dl-switch": 488734741,
+    "starboard-nx/sm3dl-switch": 489549192,
     "PepperBelly01/RS3-XBERecomp": 488233802,
     "8bitplusUK/outtrigger-recomp": 483955225,
     "hankaiyanh-dot/NFSMW2012-Recomp": 486026125,
@@ -866,6 +868,7 @@
     "TheRealAfsan/Enter-the-Matrix-Remastered": 488704470,
     "meandmydawgcoco-collab/superstar-saga-pc": 488784055,
     "ChanseyIsTheBest/pgr4-nx": 487634627,
-    "meandmydawgcoco-collab/manhunt-pc": 488806992
+    "meandmydawgcoco-collab/manhunt-pc": 488806992,
+    "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen": 489441144
   }
 }
