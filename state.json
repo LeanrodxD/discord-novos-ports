@@ -285,7 +285,8 @@
     "TheRealAfsan/Enter-the-Matrix-Remastered",
     "ChanseyIsTheBest/pgr4-nx",
     "meandmydawgcoco-collab/manhunt-pc",
-    "GTA-6-PC-Port-Reverse/.github"
+    "GTA-6-PC-Port-Reverse/.github",
+    "toxicUnicorn/roadrash-jailbreak-decomp"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -604,7 +605,8 @@
     "TheRealAfsan/Enter-the-Matrix-Remastered",
     "ChanseyIsTheBest/pgr4-nx",
     "meandmydawgcoco-collab/manhunt-pc",
-    "GTA-6-PC-Port-Reverse/.github"
+    "GTA-6-PC-Port-Reverse/.github",
+    "toxicUnicorn/roadrash-jailbreak-decomp"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -672,12 +674,12 @@
     "giacomozama/live-and-recompiled": 470504594,
     "ASarafanov/fracturerecomp": 428409247,
     "TekRantGaming/whopping-recompilation-collection": 471277904,
-    "Fuuzetsu/tenchu-shinobi-gaisen-pc": 486593294,
+    "Fuuzetsu/tenchu-shinobi-gaisen-pc": 489861892,
     "daniel-madrid-07/weeping-of-the-empire": 437997572,
     "N900x4/HauntingGround-Recomp-Project": 430244582,
     "almost-drowned-rat/THPS2X-Recompiled": 458038118,
     "n64hub/mario-party-2-recomp": 489323112,
-    "n64hub/mario-party-3-recomp": 489630327,
+    "n64hub/mario-party-3-recomp": 489950229,
     "Mabec-games/Conker-Recomped-and-Reloaded": 446815345,
     "TekRantGaming/muppet-racemania-recompiled": 429267956,
     "Adolini1715/Concrete-Jungle-PC": 458581483,
@@ -725,7 +727,7 @@
     "fasipe/Castlevania-COD-QOL": 448135491,
     "adriadam10/mkw-recomp": 483406547,
     "sebaz07/crashwoc-vita": 436404223,
-    "Destinity13/TimeSplitters-2-Native-Linux-Recomp": 488958059,
+    "Destinity13/TimeSplitters-2-Native-Linux-Recomp": 489928976,
     "vfjoo888/SuperWonders": 479827441,
     "LomoXSoft/AfroSamuraiRecomp": 484096945,
     "astromen2009/Syphon-Filter-3-pc-port": 439080094,
@@ -786,7 +788,7 @@
     "Anthonyp85/TheSuffering-Recomp": 461463767,
     "KijenP/nier-gestalt-port": 467139856,
     "ZigZagBoi1/ScarlettPort": 463801845,
-    "Kendoismebutmaybenot/wondershot": 489438939,
+    "Kendoismebutmaybenot/wondershot": 489879645,
     "ElKiro1311/smrpg-recompiled": 488539607,
     "Elroy1995/starfox-assault-recomp": 486512388,
     "godofknife/TMSRecomp": 489546212,
@@ -815,7 +817,7 @@
     "KushagraSingh78/MotorStormAEPS2Recomp": 468051249,
     "MDashK/SegaRallyChampionshipPC": 469547280,
     "MorpheusCode117/xc1de-ns2-recomp": 489038684,
-    "MorpheusCode117/xc3-ns2-recomp": 479491782,
+    "MorpheusCode117/xc3-ns2-recomp": 489918789,
     "PepperBelly01/GR2-XBERecomp": 477158101,
     "PotatoRecomp/Fatal-Frame-Collection-Android": 472508848,
     "aidencantcode/SwitchUNative": 484789599,
@@ -854,7 +856,7 @@
     "hcc35980-ai/FASTFusion-Recomp": 488492551,
     "rsc-pl/UNBURGER-Xenoblade-Recomp-Launcher": 488447188,
     "BanhMi93P/watchdogs-nx": 483114340,
-    "Mcm190/FZFr": 487491561,
+    "Mcm190/FZFr": 489796814,
     "pixl27/ProjectReCity": 487448206,
     "Sebastian007bennyS/VCS360": 482276906,
     "ibuhs/Xenith": 486993490,
@@ -866,9 +868,10 @@
     "hankaiyanh-dot/NFSMW2012-Recomp": 486026125,
     "saucekid/BR3DS": 481364189,
     "TheRealAfsan/Enter-the-Matrix-Remastered": 488704470,
-    "meandmydawgcoco-collab/superstar-saga-pc": 488784055,
+    "meandmydawgcoco-collab/superstar-saga-pc": 489884810,
     "ChanseyIsTheBest/pgr4-nx": 487634627,
     "meandmydawgcoco-collab/manhunt-pc": 488806992,
-    "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen": 489441144
+    "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen": 489441144,
+    "toxicUnicorn/roadrash-jailbreak-decomp": 489906427
   }
 }
