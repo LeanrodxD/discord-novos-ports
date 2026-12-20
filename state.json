@@ -289,7 +289,8 @@
     "toxicUnicorn/roadrash-jailbreak-decomp",
     "reshaped/jet-set-radio",
     "PotatoRecomp/GodHand-PS2Recomp",
-    "ezdahmad/FifaStreet_2"
+    "ezdahmad/FifaStreet_2",
+    "Betax24/Resident-Evil-Revelations-Native-Android-Port"
   ],
   "tracked": [
     "thebardockgames/Precursor",
@@ -612,7 +613,8 @@
     "toxicUnicorn/roadrash-jailbreak-decomp",
     "reshaped/jet-set-radio",
     "PotatoRecomp/GodHand-PS2Recomp",
-    "ezdahmad/FifaStreet_2"
+    "ezdahmad/FifaStreet_2",
+    "Betax24/Resident-Evil-Revelations-Native-Android-Port"
   ],
   "releases": {
     "Antriksh1984/TheWarriors-XBERecomp": 422819063,
@@ -680,7 +682,7 @@
     "giacomozama/live-and-recompiled": 470504594,
     "ASarafanov/fracturerecomp": 428409247,
     "TekRantGaming/whopping-recompilation-collection": 471277904,
-    "Fuuzetsu/tenchu-shinobi-gaisen-pc": 490188307,
+    "Fuuzetsu/tenchu-shinobi-gaisen-pc": 490310901,
     "daniel-madrid-07/weeping-of-the-empire": 437997572,
     "N900x4/HauntingGround-Recomp-Project": 430244582,
     "almost-drowned-rat/THPS2X-Recompiled": 458038118,
@@ -794,7 +796,7 @@
     "Anthonyp85/TheSuffering-Recomp": 461463767,
     "KijenP/nier-gestalt-port": 467139856,
     "ZigZagBoi1/ScarlettPort": 463801845,
-    "Kendoismebutmaybenot/wondershot": 489879645,
+    "Kendoismebutmaybenot/wondershot": 490261689,
     "ElKiro1311/smrpg-recompiled": 488539607,
     "Elroy1995/starfox-assault-recomp": 486512388,
     "godofknife/TMSRecomp": 489546212,
@@ -862,7 +864,7 @@
     "hcc35980-ai/FASTFusion-Recomp": 488492551,
     "rsc-pl/UNBURGER-Xenoblade-Recomp-Launcher": 488447188,
     "BanhMi93P/watchdogs-nx": 483114340,
-    "Mcm190/FZFr": 489796814,
+    "Mcm190/FZFr": 490224390,
     "pixl27/ProjectReCity": 487448206,
     "Sebastian007bennyS/VCS360": 482276906,
     "ibuhs/Xenith": 486993490,
@@ -874,12 +876,13 @@
     "hankaiyanh-dot/NFSMW2012-Recomp": 486026125,
     "saucekid/BR3DS": 481364189,
     "TheRealAfsan/Enter-the-Matrix-Remastered": 488704470,
-    "meandmydawgcoco-collab/superstar-saga-pc": 489884810,
+    "meandmydawgcoco-collab/superstar-saga-pc": 490316142,
     "ChanseyIsTheBest/pgr4-nx": 487634627,
     "meandmydawgcoco-collab/manhunt-pc": 488806992,
     "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen": 489441144,
     "toxicUnicorn/roadrash-jailbreak-decomp": 490110457,
     "PotatoRecomp/GodHand-PS2Recomp": 489996333,
-    "ezdahmad/FifaStreet_2": 490067751
+    "ezdahmad/FifaStreet_2": 490381882,
+    "Betax24/Resident-Evil-Revelations-Native-Android-Port": 489117364
   }
 }
